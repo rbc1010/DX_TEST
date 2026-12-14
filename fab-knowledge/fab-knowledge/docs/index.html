@@ -1,0 +1,51 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Fab 지식 노트</title><style>
+body{margin:0;background:#f5f6f8;color:#1c2330;font:15px/1.6 "Malgun Gothic","Noto Sans CJK KR",sans-serif}
+main{max-width:980px;margin:0 auto;padding:24px 16px 60px}
+a{color:#1f5fbf} h1{margin:8px 0 16px} h2{font-size:17px;margin:0 0 8px}
+section,details{background:#fff;border:1px solid #dde1e8;border-radius:8px;padding:14px 18px;margin:12px 0}
+details{padding:10px 14px} summary{cursor:pointer;font-weight:bold} small{color:#667085;font-weight:normal}
+dl{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+dl div{background:#fff;border:1px solid #dde1e8;border-radius:8px;padding:6px 14px}
+dt{font-size:12px;color:#667085} dd{margin:0;font-weight:bold}
+.text{white-space:pre-wrap;overflow-wrap:anywhere;margin:0 0 8px}
+.photos{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-start}
+.photos img{max-width:100%;max-height:320px;border:1px solid #dde1e8;border-radius:6px}
+.file{display:inline-block;margin:0 8px 8px 0;padding:5px 12px;border:1px solid #b9c2d0;border-radius:6px;text-decoration:none}
+.warn{background:#fff4d6;border:1px solid #e8c46a;border-radius:8px;padding:10px 14px;margin:12px 0}
+.scroll{overflow-x:auto} table{border-collapse:collapse;width:100%;background:#fff}
+th,td{border:1px solid #dde1e8;padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#eef1f6}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+button,input,select{font:inherit;padding:6px 12px;border:1px solid #b9c2d0;border-radius:6px;background:#fff;color:inherit}
+button[aria-pressed=true]{background:#1f5fbf;border-color:#1f5fbf;color:#fff}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px} .filters input{flex:1;min-width:200px}
+</style></head><body><main><h1>Fab 지식 노트</h1><div class="chips"><button data-process="" aria-pressed="true">전체 2</button><button data-process="Photo" aria-pressed="false">Photo 0</button><button data-process="Etch" aria-pressed="false">Etch 1</button><button data-process="Diffusion" aria-pressed="false">Diffusion 0</button><button data-process="Implant" aria-pressed="false">Implant 0</button><button data-process="Deposition" aria-pressed="false">Deposition 0</button><button data-process="CMP" aria-pressed="false">CMP 1</button><button data-process="Metal" aria-pressed="false">Metal 0</button><button data-process="Clean" aria-pressed="false">Clean 0</button><button data-process="Test" aria-pressed="false">Test 0</button></div><div class="filters"><input id="q" placeholder="검색 (장비, 불량유형, 본문, 메일 내용)"><select id="state"><option value="">상태 전체</option><option>조치중</option><option>해결</option></select></div><p><small id="count"></small></p><div class="scroll"><table><thead><tr><th>발생일</th><th>제목</th><th>공정</th><th>장비</th><th>불량유형</th><th>상태</th></tr></thead><tbody><tr data-process="Etch" data-state="조치중" data-text="2026-002_etch_cd불량 [가상] etch 후 line cd 하부 확대 2026-11-20 etch etch-b (가상) cd 조치중 현상 단면에서 line 하부가 상부보다 넓게 확인됨. 원인 (추정) chamber 상태 변화에 따른 polymer 증가 가능성 (확인 필요) 조치 chamber clean 후 monitor 예정"><td>2026-11-20</td><td><a href="issue/2026-002_Etch_CD%EB%B6%88%EB%9F%89.html">[가상] Etch 후 line CD 하부 확대</a></td><td>Etch</td><td>ETCH-B (가상)</td><td>CD</td><td>조치중</td></tr><tr data-process="CMP" data-state="해결" data-text="2026-001_cmp_스크래치 [가상] cmp 후 wafer 가장자리 원호형 스크래치 2026-11-03 cmp cmp-a (가상) scratch 해결 현상 cmp 후 검사에서 wafer 좌하단에 원호형 스크래치 확인.
+같은 장비에서 진행한 lot에 집중됨. 원인 (확정) pad conditioner에서 떨어진 입자 (예시 내용) 조치 1. 해당 장비 hold
+2. pad·conditioner 교체
+3. monitor wafer로 확인 후 release 결과·재발방지 교체 후 재발 없음. conditioner 사용 시간 점검 주기 추가. 배운 점 원호 모양 스크래치는 장비의 회전 궤적과 비교해 볼 것. 업데이트 이력 2026-11-03 최초 작성
+2026-11-10 결과 추가 [가상] cmp-a 스크래치 발생 공유 홍길동 안녕하세요.
+
+cmp-a 진행 lot에서 스크래치가 확인되어 공유드립니다.
+장비 hold 후 pad 상태 점검 예정입니다.
+
+(가상 예시 메일)   측정데이터.xlsx · 측정     wafer  scratch 개수 (교체 전)  scratch 개수 (교체 후)    #1  14  0    #2  9  1    #3  11  0     "><td>2026-11-03</td><td><a href="issue/2026-001_CMP_%EC%8A%A4%ED%81%AC%EB%9E%98%EC%B9%98.html">[가상] CMP 후 wafer 가장자리 원호형 스크래치</a></td><td>CMP</td><td>CMP-A (가상)</td><td>Scratch</td><td>해결</td></tr></tbody></table></div><script>
+var proc="",rows=document.querySelectorAll("tbody tr"),
+    box=document.getElementById("q"),state=document.getElementById("state");
+function apply(){
+  var words=box.value.toLowerCase().split(/\s+/),n=0;
+  rows.forEach(function(r){
+    var ok=(!proc||r.dataset.process===proc)&&(!state.value||r.dataset.state===state.value)
+      &&words.every(function(w){return r.dataset.text.indexOf(w)>=0;});
+    r.hidden=!ok; if(ok)n++;
+  });
+  document.getElementById("count").textContent=n+"건";
+}
+document.querySelectorAll(".chips button").forEach(function(b){
+  b.onclick=function(){
+    proc=b.dataset.process;
+    document.querySelectorAll(".chips button").forEach(function(x){x.setAttribute("aria-pressed",x===b);});
+    apply();
+  };
+});
+box.oninput=apply; state.onchange=apply; apply();
+</script></main></body></html>
